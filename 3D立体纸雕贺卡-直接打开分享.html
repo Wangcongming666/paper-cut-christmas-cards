@@ -296,6 +296,11 @@ main[data-open='true'] .stage-arrow {
   cursor: pointer;
 }
 
+/* Once the gallery exists, its moving cards replace the static loading cover. */
+.fan-deck:not(:empty) ~ .proof {
+  visibility: hidden;
+}
+
 main[data-renderer='webgl'] canvas { visibility: visible; }
 main[data-renderer='webgl'] .proof, main[data-open='true'] .proof { visibility: hidden; }
 
