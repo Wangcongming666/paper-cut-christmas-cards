@@ -1165,6 +1165,8 @@ export async function createScene(canvas, card, style = {}, options = {}) {
   function pageRectVars() {
     const parent = canvas.parentElement;
     if (!parent || !cachedRect.width || !cachedRect.height) return;
+    // Paused scenes can project before their first render updates the camera.
+    camera.updateMatrixWorld(true);
     let minX = Infinity;
     let minY = Infinity;
     let maxX = -Infinity;
@@ -1189,6 +1191,7 @@ export async function createScene(canvas, card, style = {}, options = {}) {
     const ry = Math.round(minY);
     const rw = Math.round(maxX - minX);
     const rh = Math.round(maxY - minY);
+    if (![rx, ry, rw, rh].every(Number.isFinite) || rw <= 0 || rh <= 0) return;
     const pageKey = `${rx},${ry},${rw},${rh}`;
     const style = parent.style;
     if (pageKey !== lastPageRectKey) {
