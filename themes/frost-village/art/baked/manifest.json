@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "card": "frost-village",
+  "entries": [
+    {
+      "key": "base|frost-village|1.15|1.5",
+      "name": "base",
+      "normal": "base-normal.webp",
+      "surface": "base-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/cloud-left.webp|360",
+      "name": "layer-cloud-left",
+      "normal": "layer-cloud-left-normal.webp",
+      "surface": "layer-cloud-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/cloud-left.webp|360",
+      "name": "layer-cloud-right",
+      "normal": "layer-cloud-right-normal.webp",
+      "surface": "layer-cloud-right-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-tl.webp|360",
+      "name": "layer-star-tl",
+      "normal": "layer-star-tl-normal.webp",
+      "surface": "layer-star-tl-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-tl.webp|360",
+      "name": "layer-star-tr",
+      "normal": "layer-star-tr-normal.webp",
+      "surface": "layer-star-tr-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-tl.webp|360",
+      "name": "layer-star-bl",
+      "normal": "layer-star-bl-normal.webp",
+      "surface": "layer-star-bl-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-tl.webp|360",
+      "name": "layer-star-br",
+      "normal": "layer-star-br-normal.webp",
+      "surface": "layer-star-br-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/snowflake.webp|360",
+      "name": "layer-snowflake",
+      "normal": "layer-snowflake-normal.webp",
+      "surface": "layer-snowflake-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/wreath-left.webp|360",
+      "name": "layer-wreath-left",
+      "normal": "layer-wreath-left-normal.webp",
+      "surface": "layer-wreath-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/wreath-right.webp|360",
+      "name": "layer-wreath-right",
+      "normal": "layer-wreath-right-normal.webp",
+      "surface": "layer-wreath-right-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/top-bow.webp|360",
+      "name": "layer-top-bow",
+      "normal": "layer-top-bow-normal.webp",
+      "surface": "layer-top-bow-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/streetlamp.webp|360",
+      "name": "layer-streetlamp",
+      "normal": "layer-streetlamp-normal.webp",
+      "surface": "layer-streetlamp-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/snowman.webp|360",
+      "name": "layer-snowman",
+      "normal": "layer-snowman-normal.webp",
+      "surface": "layer-snowman-surface.webp"
+    }
+  ]
+}

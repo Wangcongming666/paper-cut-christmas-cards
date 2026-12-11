@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "card": "crimson-shop",
+  "entries": [
+    {
+      "key": "base|crimson-shop|1.15|1.5",
+      "name": "base",
+      "normal": "base-normal.webp",
+      "surface": "base-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-left.webp|360",
+      "name": "layer-star-left",
+      "normal": "layer-star-left-normal.webp",
+      "surface": "layer-star-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-left.webp|360",
+      "name": "layer-star-right",
+      "normal": "layer-star-right-normal.webp",
+      "surface": "layer-star-right-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/wreath.webp|360",
+      "name": "layer-wreath",
+      "normal": "layer-wreath-normal.webp",
+      "surface": "layer-wreath-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/gifts-left.webp|360",
+      "name": "layer-gifts-left",
+      "normal": "layer-gifts-left-normal.webp",
+      "surface": "layer-gifts-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/gifts-left.webp|360",
+      "name": "layer-gifts-right",
+      "normal": "layer-gifts-right-normal.webp",
+      "surface": "layer-gifts-right-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/swag-left.webp|360",
+      "name": "layer-swag-left",
+      "normal": "layer-swag-left-normal.webp",
+      "surface": "layer-swag-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/stocking.webp|360",
+      "name": "layer-stocking",
+      "normal": "layer-stocking-normal.webp",
+      "surface": "layer-stocking-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/awning.webp|360",
+      "name": "layer-awning",
+      "normal": "layer-awning-normal.webp",
+      "surface": "layer-awning-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/gingerbread.webp|360",
+      "name": "layer-gingerbread",
+      "normal": "layer-gingerbread-normal.webp",
+      "surface": "layer-gingerbread-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/teddy-bear.webp|360",
+      "name": "layer-teddy-bear",
+      "normal": "layer-teddy-bear-normal.webp",
+      "surface": "layer-teddy-bear-surface.webp"
+    }
+  ]
+}

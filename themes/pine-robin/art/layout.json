@@ -1,0 +1,166 @@
+{
+  "base": "./art/cover-base.webp",
+  "cover": "./art/cover.webp",
+  "size": [
+    940,
+    1316
+  ],
+  "winterEffects": true,
+  "items": [
+    {
+      "id": "star-left",
+      "src": "./art/elements/star-left.webp",
+      "box": [
+        122,
+        515,
+        68
+      ],
+      "lift": 0.011,
+      "bob": 0.0012
+    },
+    {
+      "id": "star-right",
+      "src": "./art/elements/star-left.webp",
+      "box": [
+        776,
+        390,
+        64
+      ],
+      "lift": 0.011,
+      "bob": 0.0012
+    },
+    {
+      "id": "star-wreath-l",
+      "src": "./art/elements/star-left.webp",
+      "box": [
+        308,
+        1074,
+        48
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "star-wreath-r",
+      "src": "./art/elements/star-left.webp",
+      "box": [
+        584,
+        1074,
+        48
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "wreath",
+      "src": "./art/elements/wreath.webp",
+      "box": [
+        392,
+        1018,
+        156
+      ],
+      "lift": 0.014
+    },
+    {
+      "id": "pine-top",
+      "src": "./art/elements/pine-top.webp",
+      "box": [
+        108,
+        220,
+        220
+      ],
+      "lift": 0.016
+    },
+    {
+      "id": "pine-bottom",
+      "src": "./art/elements/pine-top.webp",
+      "box": [
+        72,
+        742,
+        168
+      ],
+      "lift": 0.019
+    },
+    {
+      "id": "fawn",
+      "src": "./art/elements/fawn.webp",
+      "box": [
+        222,
+        622,
+        156
+      ],
+      "lift": 0.023
+    },
+    {
+      "id": "lantern-bow",
+      "src": "./art/elements/lantern-bow.webp",
+      "box": [
+        644,
+        152,
+        158
+      ],
+      "lift": 0.022,
+      "bob": 0.0018
+    },
+    {
+      "id": "robin-holly",
+      "src": "./art/elements/robin-holly.webp",
+      "box": [
+        602,
+        468,
+        215
+      ],
+      "lift": 0.024
+    },
+    {
+      "id": "wax-envelope",
+      "src": "./art/elements/wax-envelope.webp",
+      "box": [
+        562,
+        738,
+        232
+      ],
+      "lift": 0.026
+    },
+    {
+      "id": "ribbon-bow",
+      "src": "./art/elements/ribbon-bow.webp",
+      "box": [
+        370,
+        816,
+        200
+      ],
+      "lift": 0.028
+    }
+  ],
+  "motifs": [
+    {
+      "src": "./art/elements/wreath.webp",
+      "px": 540
+    },
+    {
+      "src": "./art/elements/star-left.webp",
+      "px": 300
+    }
+  ],
+  "glow": {
+    "at": [
+      535,
+      745
+    ],
+    "color": "#ffd67a",
+    "size": 0.54,
+    "intensity": 0.76,
+    "flicker": true
+  },
+  "particles": {
+    "kind": "snow",
+    "area": [
+      290,
+      240,
+      360,
+      560
+    ],
+    "count": 42,
+    "size": 0.14
+  },
+  "backLine": "Whispering Pines · Winter Edition"
+}

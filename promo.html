@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D 立体纸雕贺卡 · 小红书宣传片</title>
+  <link rel="stylesheet" href="./vendor/fonts/fonts.css">
+  <style>
+    :root {
+      --paper: #fbfaf9;
+      --paper-warm: #f4eee4;
+      --ink: #1c1917;
+      --ink-soft: #57534e;
+      --gold: #c7a153;
+      --serif: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+      --sans: "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #ece7df;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Exact 1080x1920 9:16 vertical stage scaled cleanly to fit any preview window */
+    #viewport {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse 90% 62% at 50% 48%, #ffffff 0%, #fbfaf9 48%, #f1eae0 100%);
+      transform-origin: center center;
+      box-shadow: 0 28px 90px rgba(26, 24, 22, 0.22);
+    }
+
+    body.is-export {
+      background: var(--paper);
+      display: block;
+    }
+
+    body.is-export #viewport {
+      box-shadow: none;
+      transform: none !important;
+    }
+
+    /* Subtle animated paper-grain & ambient warm glow layer */
+    #bg-aura {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 50% 46%, rgba(215, 182, 114, 0.12) 0%, rgba(215, 182, 114, 0) 60%);
+    }
+
+    /* Subtle gallery hairline frame tucked softly inside the 9:16 poster */
+    #poster-frame {
+      position: absolute;
+      inset: 44px;
+      border: 1.5px solid rgba(199, 161, 83, 0.22);
+      pointer-events: none;
+      z-index: 4;
+    }
+
+    #gl-canvas {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      display: block;
+      z-index: 2;
+    }
+
+    /* Top Safe-Zone Editorial Typography Pocket (y: 236..445, x: 76..920) */
+    #copy-top {
+      position: absolute;
+      left: 78px;
+      right: 120px;
+      top: 238px;
+      z-index: 6;
+      pointer-events: none;
+    }
+
+    .headline-line {
+      font-family: var(--serif);
+      font-size: 68px;
+      font-weight: 600;
+      line-height: 1.22;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+      will-change: transform, opacity;
+    }
+
+    .headline-line.is-accent {
+      position: relative;
+      display: inline-block;
+      color: #1c1917;
+    }
+
+    .gold-underline {
+      display: block;
+      height: 7px;
+      margin-top: -9px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(207, 164, 78, 0.75), rgba(230, 201, 126, 0.28));
+      transform-origin: left center;
+    }
+
+    .sub-line {
+      margin-top: 16px;
+      font-family: var(--sans);
+      font-size: 32px;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      color: var(--ink-soft);
+      will-change: transform, opacity;
+    }
+
+    /* Lower Safe-Zone Subtle Footer (y: 1468..1540 — clean breathing room below the 3D card & above Xiaohongshu bottom UI!) */
+    #copy-bottom {
+      position: absolute;
+      left: 78px;
+      right: 148px;
+      top: 1468px;
+      z-index: 6;
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .style-caption-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      opacity: 0;
+    }
+
+    .swatch-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid rgba(207, 198, 186, 0.7);
+      box-shadow: 0 10px 30px rgba(26, 24, 22, 0.07);
+      font-size: 30px;
+      font-weight: 500;
+      color: var(--ink);
+      letter-spacing: 0.04em;
+    }
+
+    .swatch-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(28, 25, 23, 0.2);
+    }
+
+    .finale-cta {
+      opacity: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .finale-tag {
+      font-family: var(--sans);
+      font-size: 34px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: #3f3a34;
+    }
+
+    .finale-rule {
+      width: 110px;
+      height: 3px;
+      background: var(--gold);
+      border-radius: 2px;
+    }
+
+    /* Animated subtle touch-swipe gesture hint during 5-card carousel */
+    #swipe-cue {
+      position: absolute;
+      left: 50%;
+      top: 1310px;
+      width: 66px;
+      height: 66px;
+      margin-left: -33px;
+      border-radius: 50%;
+      border: 2.5px solid rgba(199, 161, 83, 0.78);
+      background: rgba(255, 255, 255, 0.72);
+      box-shadow: 0 8px 24px rgba(26, 24, 22, 0.14);
+      z-index: 7;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Optional Xiaohongshu safe-zone overlay (?safe=1) */
+    #safe-overlay {
+      display: none;
+      position: absolute;
+      inset: 0;
+      z-index: 20;
+      pointer-events: none;
+    }
+    body.show-safe #safe-overlay { display: block; }
+    .safe-band-top { position: absolute; left: 0; right: 0; top: 0; height: 240px; background: rgba(220, 38, 38, 0.16); border-bottom: 2px dashed rgba(220, 38, 38, 0.7); }
+    .safe-band-bot { position: absolute; left: 0; right: 0; bottom: 0; height: 390px; background: rgba(220, 38, 38, 0.16); border-top: 2px dashed rgba(220, 38, 38, 0.7); }
+    .safe-band-right { position: absolute; right: 0; top: 900px; bottom: 390px; width: 140px; background: rgba(234, 88, 12, 0.18); border-left: 2px dashed rgba(234, 88, 12, 0.7); }
+
+    /* Optional ?debug=1 scrubber bar */
+    #debug-bar {
+      display: none;
+      position: fixed;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      z-index: 40;
+      background: rgba(28, 25, 23, 0.88);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 12px;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+    }
+    body.show-debug #debug-bar { display: flex; }
+    #debug-bar input { flex: 1; }
+  </style>
+</head>
+<body>
+  <div id="viewport">
+    <div id="bg-aura"></div>
+    <canvas id="gl-canvas" width="1080" height="1920"></canvas>
+    <div id="poster-frame"></div>
+
+    <div id="copy-top">
+      <div id="line-1" class="headline-line"></div>
+      <div id="line-2-wrap" class="headline-line is-accent">
+        <span id="line-2"></span>
+        <span id="gold-bar" class="gold-underline"></span>
+      </div>
+      <div id="sub-line" class="sub-line"></div>
+    </div>
+
+    <div id="swipe-cue"></div>
+
+    <div id="copy-bottom">
+      <div id="style-caption" class="style-caption-row">
+        <span class="swatch-pill">
+          <span id="swatch-dot" class="swatch-dot"></span>
+          <span id="swatch-name">雾绿松林</span>
+        </span>
+      </div>
+      <div id="finale-cta" class="finale-cta">
+        <div class="finale-rule"></div>
+        <div class="finale-tag">手机电脑点开即看 · 支持专属祝福定制</div>
+      </div>
+    </div>
+
+    <div id="safe-overlay">
+      <div class="safe-band-top"></div>
+      <div class="safe-band-bot"></div>
+      <div class="safe-band-right"></div>
+    </div>
+  </div>
+
+  <div id="debug-bar">
+    <button id="dbg-play" type="button">暂停</button>
+    <input id="dbg-scrub" type="range" min="0" max="20" step="0.0333" value="0" />
+    <span id="dbg-time">0.00s / 20.00s</span>
+  </div>
+
+  <script type="module" src="./promo.js"></script>
+</body>
+</html>

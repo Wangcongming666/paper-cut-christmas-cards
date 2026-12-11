@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "card": "lilac-twilight",
+  "entries": [
+    {
+      "key": "base|lilac-twilight|1.15|1.5",
+      "name": "base",
+      "normal": "base-normal.webp",
+      "surface": "base-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/cloud-left.webp|360",
+      "name": "layer-cloud-left",
+      "normal": "layer-cloud-left-normal.webp",
+      "surface": "layer-cloud-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/cloud-right.webp|360",
+      "name": "layer-cloud-right",
+      "normal": "layer-cloud-right-normal.webp",
+      "surface": "layer-cloud-right-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-left.webp|360",
+      "name": "layer-star-left",
+      "normal": "layer-star-left-normal.webp",
+      "surface": "layer-star-left-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-right.webp|360",
+      "name": "layer-star-right",
+      "normal": "layer-star-right-normal.webp",
+      "surface": "layer-star-right-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-left.webp|360",
+      "name": "layer-star-bot-l",
+      "normal": "layer-star-bot-l-normal.webp",
+      "surface": "layer-star-bot-l-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/star-left.webp|360",
+      "name": "layer-star-bot-r",
+      "normal": "layer-star-bot-r-normal.webp",
+      "surface": "layer-star-bot-r-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/snowflake.webp|360",
+      "name": "layer-snowflake",
+      "normal": "layer-snowflake-normal.webp",
+      "surface": "layer-snowflake-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/moon.webp|360",
+      "name": "layer-moon",
+      "normal": "layer-moon-normal.webp",
+      "surface": "layer-moon-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/lantern-bow.webp|360",
+      "name": "layer-lantern-bow",
+      "normal": "layer-lantern-bow-normal.webp",
+      "surface": "layer-lantern-bow-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/fawn.webp|360",
+      "name": "layer-fawn",
+      "normal": "layer-fawn-normal.webp",
+      "surface": "layer-fawn-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/wax-envelope.webp|360",
+      "name": "layer-wax-envelope",
+      "normal": "layer-wax-envelope-normal.webp",
+      "surface": "layer-wax-envelope-surface.webp"
+    },
+    {
+      "key": "layer|./art/elements/ribbon.webp|360",
+      "name": "layer-ribbon",
+      "normal": "layer-ribbon-normal.webp",
+      "surface": "layer-ribbon-surface.webp"
+    }
+  ]
+}

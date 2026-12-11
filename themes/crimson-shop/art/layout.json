@@ -1,0 +1,147 @@
+{
+  "base": "./art/cover-base.webp",
+  "cover": "./art/cover.webp",
+  "size": [
+    940,
+    1316
+  ],
+  "winterEffects": false,
+  "items": [
+    {
+      "id": "star-left",
+      "src": "./art/elements/star-left.webp",
+      "box": [
+        290,
+        1122,
+        66
+      ],
+      "lift": 0.012,
+      "bob": 0.0012
+    },
+    {
+      "id": "star-right",
+      "src": "./art/elements/star-left.webp",
+      "box": [
+        584,
+        1122,
+        66
+      ],
+      "lift": 0.012,
+      "bob": 0.0012
+    },
+    {
+      "id": "wreath",
+      "src": "./art/elements/wreath.webp",
+      "box": [
+        396,
+        1084,
+        148
+      ],
+      "lift": 0.015
+    },
+    {
+      "id": "gifts-left",
+      "src": "./art/elements/gifts-left.webp",
+      "box": [
+        112,
+        725,
+        224
+      ],
+      "lift": 0.018
+    },
+    {
+      "id": "gifts-right",
+      "src": "./art/elements/gifts-left.webp",
+      "box": [
+        608,
+        732,
+        218
+      ],
+      "lift": 0.018
+    },
+    {
+      "id": "swag-left",
+      "src": "./art/elements/swag-left.webp",
+      "box": [
+        86,
+        315,
+        152
+      ],
+      "lift": 0.02,
+      "bob": 0.0012
+    },
+    {
+      "id": "stocking",
+      "src": "./art/elements/stocking.webp",
+      "box": [
+        742,
+        308,
+        122
+      ],
+      "lift": 0.023,
+      "bob": 0.0016
+    },
+    {
+      "id": "awning",
+      "src": "./art/elements/awning.webp",
+      "box": [
+        112,
+        92,
+        716
+      ],
+      "lift": 0.025
+    },
+    {
+      "id": "gingerbread",
+      "src": "./art/elements/gingerbread.webp",
+      "box": [
+        482,
+        746,
+        168
+      ],
+      "lift": 0.026
+    },
+    {
+      "id": "teddy-bear",
+      "src": "./art/elements/teddy-bear.webp",
+      "box": [
+        278,
+        730,
+        198
+      ],
+      "lift": 0.028
+    }
+  ],
+  "motifs": [
+    {
+      "src": "./art/elements/wreath.webp",
+      "px": 540
+    },
+    {
+      "src": "./art/elements/star-left.webp",
+      "px": 300
+    }
+  ],
+  "glow": {
+    "at": [
+      470,
+      560
+    ],
+    "color": "#ffd070",
+    "size": 0.72,
+    "intensity": 0.86,
+    "flicker": true
+  },
+  "particles": {
+    "kind": "gold",
+    "area": [
+      210,
+      260,
+      520,
+      540
+    ],
+    "count": 44,
+    "size": 0.145
+  },
+  "backLine": "Christmas Toyshop · Velvet Edition"
+}

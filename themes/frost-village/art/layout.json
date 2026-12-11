@@ -1,0 +1,166 @@
+{
+  "base": "./art/cover-base.webp",
+  "cover": "./art/cover.webp",
+  "size": [
+    940,
+    1316
+  ],
+  "winterEffects": true,
+  "items": [
+    {
+      "id": "cloud-left",
+      "src": "./art/elements/cloud-left.webp",
+      "box": [
+        54,
+        345,
+        205
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "cloud-right",
+      "src": "./art/elements/cloud-left.webp",
+      "box": [
+        680,
+        420,
+        195
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "star-tl",
+      "src": "./art/elements/star-tl.webp",
+      "box": [
+        78,
+        225,
+        68
+      ],
+      "lift": 0.012,
+      "bob": 0.0012
+    },
+    {
+      "id": "star-tr",
+      "src": "./art/elements/star-tl.webp",
+      "box": [
+        792,
+        228,
+        74
+      ],
+      "lift": 0.012,
+      "bob": 0.0012
+    },
+    {
+      "id": "star-bl",
+      "src": "./art/elements/star-tl.webp",
+      "box": [
+        306,
+        1082,
+        52
+      ],
+      "lift": 0.011
+    },
+    {
+      "id": "star-br",
+      "src": "./art/elements/star-tl.webp",
+      "box": [
+        582,
+        1082,
+        52
+      ],
+      "lift": 0.011
+    },
+    {
+      "id": "snowflake",
+      "src": "./art/elements/snowflake.webp",
+      "box": [
+        395,
+        1012,
+        150
+      ],
+      "lift": 0.015
+    },
+    {
+      "id": "wreath-left",
+      "src": "./art/elements/wreath-left.webp",
+      "box": [
+        108,
+        198,
+        215
+      ],
+      "lift": 0.018
+    },
+    {
+      "id": "wreath-right",
+      "src": "./art/elements/wreath-right.webp",
+      "box": [
+        626,
+        204,
+        205
+      ],
+      "lift": 0.018
+    },
+    {
+      "id": "top-bow",
+      "src": "./art/elements/top-bow.webp",
+      "box": [
+        352,
+        92,
+        236
+      ],
+      "lift": 0.024,
+      "bob": 0.0012
+    },
+    {
+      "id": "streetlamp",
+      "src": "./art/elements/streetlamp.webp",
+      "box": [
+        696,
+        655,
+        114
+      ],
+      "lift": 0.025
+    },
+    {
+      "id": "snowman",
+      "src": "./art/elements/snowman.webp",
+      "box": [
+        132,
+        742,
+        184
+      ],
+      "lift": 0.027
+    }
+  ],
+  "motifs": [
+    {
+      "src": "./art/elements/snowflake.webp",
+      "px": 540
+    },
+    {
+      "src": "./art/elements/star-tl.webp",
+      "px": 300
+    }
+  ],
+  "glow": {
+    "at": [
+      753,
+      718
+    ],
+    "color": "#ffd685",
+    "size": 0.52,
+    "intensity": 0.78,
+    "flicker": true
+  },
+  "particles": {
+    "kind": "snow",
+    "area": [
+      205,
+      225,
+      530,
+      670
+    ],
+    "count": 44,
+    "size": 0.145
+  },
+  "backLine": "Alpine Frost · Winter Edition"
+}

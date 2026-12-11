@@ -1,0 +1,166 @@
+{
+  "base": "./art/cover-base.webp",
+  "cover": "./art/cover.webp",
+  "size": [
+    940,
+    1316
+  ],
+  "winterEffects": true,
+  "items": [
+    {
+      "id": "cloud-left",
+      "src": "./art/elements/cloud-left.webp",
+      "box": [
+        58,
+        300,
+        224
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "cloud-right",
+      "src": "./art/elements/cloud-right.webp",
+      "box": [
+        654,
+        428,
+        220
+      ],
+      "lift": 0.01
+    },
+    {
+      "id": "star-left",
+      "src": "./art/elements/star-left.webp",
+      "box": [
+        92,
+        578,
+        68
+      ],
+      "lift": 0.012,
+      "bob": 0.0012
+    },
+    {
+      "id": "star-right",
+      "src": "./art/elements/star-right.webp",
+      "box": [
+        772,
+        315,
+        86
+      ],
+      "lift": 0.012,
+      "bob": 0.0012
+    },
+    {
+      "id": "star-bot-l",
+      "src": "./art/elements/star-left.webp",
+      "box": [
+        310,
+        1068,
+        50
+      ],
+      "lift": 0.011
+    },
+    {
+      "id": "star-bot-r",
+      "src": "./art/elements/star-left.webp",
+      "box": [
+        580,
+        1068,
+        50
+      ],
+      "lift": 0.011
+    },
+    {
+      "id": "snowflake",
+      "src": "./art/elements/snowflake.webp",
+      "box": [
+        396,
+        1006,
+        148
+      ],
+      "lift": 0.014
+    },
+    {
+      "id": "moon",
+      "src": "./art/elements/moon.webp",
+      "box": [
+        74,
+        102,
+        208
+      ],
+      "lift": 0.018
+    },
+    {
+      "id": "lantern-bow",
+      "src": "./art/elements/lantern-bow.webp",
+      "box": [
+        666,
+        98,
+        166
+      ],
+      "lift": 0.022,
+      "bob": 0.0018
+    },
+    {
+      "id": "fawn",
+      "src": "./art/elements/fawn.webp",
+      "box": [
+        126,
+        636,
+        166
+      ],
+      "lift": 0.024
+    },
+    {
+      "id": "wax-envelope",
+      "src": "./art/elements/wax-envelope.webp",
+      "box": [
+        602,
+        718,
+        220
+      ],
+      "lift": 0.025
+    },
+    {
+      "id": "ribbon",
+      "src": "./art/elements/ribbon.webp",
+      "box": [
+        168,
+        818,
+        604
+      ],
+      "lift": 0.028
+    }
+  ],
+  "motifs": [
+    {
+      "src": "./art/elements/snowflake.webp",
+      "px": 540
+    },
+    {
+      "src": "./art/elements/star-left.webp",
+      "px": 300
+    }
+  ],
+  "glow": {
+    "at": [
+      418,
+      640
+    ],
+    "color": "#ffd98c",
+    "size": 0.56,
+    "intensity": 0.74,
+    "flicker": true
+  },
+  "particles": {
+    "kind": "gold",
+    "area": [
+      218,
+      140,
+      504,
+      655
+    ],
+    "count": 42,
+    "size": 0.145
+  },
+  "backLine": "Lilac Twilight · Dream Edition"
+}
